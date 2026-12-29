@@ -15,12 +15,16 @@ body {
     transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition for theme colors */
 }
 
+#brand{
+    margin-left: 785px;
+}
+
 /* Header Navigation */
 header nav ul {
     list-style: none;
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
+    justify-content: flex-end;
     padding: 20px;
 }
 
